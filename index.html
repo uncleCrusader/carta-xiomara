@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carta a Xiomara</title>
+    <meta name="description" content="Una carta de Navidad para Xiomara, con fotos y el PDF completo.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      document.documentElement.classList.add("js");
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("sin-apertura");
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div id="apertura" class="apertura" role="dialog" aria-modal="true" aria-labelledby="apertura-titulo">
+      <div class="apertura-fondo" aria-hidden="true"></div>
+      <div class="sobre" id="sobre">
+        <div class="sobre-solapa" aria-hidden="true"></div>
+        <div class="sobre-cuerpo">
+          <p class="sobre-para">Para Xiomara</p>
+          <p class="sobre-titulo" id="apertura-titulo">Una carta que ya no se guarda</p>
+          <p class="sobre-nota">Navidad. Sin filtros y sin recortes.</p>
+          <button class="lacre" type="button" id="abrir-carta">Abrir la carta</button>
+        </div>
+      </div>
+      <button class="saltar" type="button" id="saltar-apertura">Saltar la apertura</button>
+    </div>
+
+    <header class="topbar">
+      <p class="marca">Para Xiomi</p>
+      <nav aria-label="Secciones de la carta">
+        <a href="#carta">Carta</a>
+        <a href="#fotos">Fotos</a>
+        <a href="#descarga">PDF</a>
+      </nav>
+      <div class="musica" id="musica" hidden>
+        <button class="musica-btn" type="button" id="musica-btn" aria-pressed="false">Poner música</button>
+        <p class="musica-estado" id="musica-estado" hidden></p>
+      </div>
+    </header>
+
+    <audio id="pista" preload="none" loop>
+      <source src="assets/audio/fondo.mp3" type="audio/mpeg">
+    </audio>
+
+    <main id="contenido">
+      <section class="hero entra" aria-labelledby="hero-titulo">
+        <div class="hero-copy entra-hijo">
+          <p class="hero-kicker">Feliz Navidad</p>
+          <h1 id="hero-titulo">Xiomara</h1>
+          <p class="hero-lead">Esta carta no se va a quedar en el fondo de un clóset: quiero que la tengas tú, entera.</p>
+          <a class="btn btn-lacre" href="assets/carta/Carta_a_Xiomara.pdf" download="Carta_a_Xiomara.pdf">Descargar la carta en PDF</a>
+        </div>
+        <figure class="hero-foto entra-hijo">
+          <picture>
+            <source srcset="assets/fotos/nosotros-lago.webp" type="image/webp">
+            <img src="assets/fotos/nosotros-lago.jpg" width="1800" height="1012" alt="Osvaldo y Xiomara abrazados frente al lago, al atardecer" fetchpriority="high">
+          </picture>
+        </figure>
+      </section>
+
+      <article class="carta" id="carta">
+        <header class="carta-head reveal">
+          <h2>Querida Xiomara</h2>
+          <p>Sé que las cartas donde uno dice la verdad más cruda se supone que se guardan en una caja, como las de Lara Jean, lejos de todos. Pero hoy es Navidad y ya no quiero esconder lo que siento.</p>
+        </header>
+
+        <section class="pasaje pasaje-ancho reveal" aria-labelledby="pasaje-juntos">
+          <h3 id="pasaje-juntos">El momento fue vernos vivir</h3>
+          <p>Si tuviera que elegir el momento en que me di cuenta de que estaba enamorado de ti de verdad, no sería una fecha puntual ni algo gigante. Fue más bien ver cómo son nuestras vidas juntas: verte disfrutar tus propios espacios, tus partidas de Valorant o Roblox por tu cuenta, tus salidas con tus amigos, y al mismo tiempo el refugio que armamos cuando estamos juntos.</p>
+          <p>Me acuerdo de las tardes y noches en la casa con la Switch 2, peleando en Street Fighter 6 o tirándonos de todo en Mario Kart, bailando Just Dance, cocinando algo juntos, sacando juegos de mesa, poniendo películas o quedándonos horas en conversaciones profundas, de esas en que uno pierde la noción del tiempo.</p>
+          <div class="pasaje-fotos">
+            <figure class="foto-impresa reveal-foto">
+              <button class="foto-btn" type="button" data-foto="nosotros-casa" aria-label="Ver foto: Selfie de Osvaldo y Xiomara en casa">
+                <picture>
+                  <source srcset="assets/fotos/nosotros-casa.webp" type="image/webp">
+                  <img src="assets/fotos/nosotros-casa.jpg" width="1051" height="1400" alt="Selfie de Osvaldo y Xiomara en casa" loading="lazy">
+                </picture>
+              </button>
+              <figcaption>En casa, sin apuro.</figcaption>
+            </figure>
+            <figure class="foto-impresa reveal-foto">
+              <button class="foto-btn" type="button" data-foto="nosotros-parque" aria-label="Ver foto: Selfie de Xiomara y Osvaldo al aire libre, bajo un árbol">
+                <picture>
+                  <source srcset="assets/fotos/nosotros-parque.webp" type="image/webp">
+                  <img src="assets/fotos/nosotros-parque.jpg" width="1051" height="1400" alt="Selfie de Xiomara y Osvaldo al aire libre, bajo un árbol" loading="lazy">
+                </picture>
+              </button>
+              <figcaption>Afuera, un día cualquiera.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="pasaje pasaje-lado reveal" aria-labelledby="pasaje-ella">
+          <div>
+            <h3 id="pasaje-ella">La Xiomi real</h3>
+            <p>Me llega mucho cuando en las mañanas heladas me decías que no querías levantarte a entrenar o ir a tu práctica, y aun así sacabas fuerzas para bañarte y salir a cumplir. Y disfruto de verdad verte alegre con tus amistades, porque ahí veo a la Xiomi real: una chica simpática, preocupada de su gente y con un carisma que se nota a la legua.</p>
+          </div>
+          <figure class="foto-impresa foto-impresa-alta reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-dojo" aria-label="Ver foto: Xiomara sonriendo en el dojo, con cinturón café y polerón negro">
+              <picture>
+                <source srcset="assets/fotos/xiomara-dojo.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-dojo.jpg" width="787" height="1400" alt="Xiomara sonriendo en el dojo, con cinturón café y polerón negro" loading="lazy">
+              </picture>
+            </button>
+          </figure>
+        </section>
+
+        <section class="pasaje pasaje-tinta reveal" aria-labelledby="pasaje-real">
+          <h3 id="pasaje-real">Lo que más me marcó fue lo real</h3>
+          <p>Tuvimos momentos felices que me llenaron el pecho, pero también momentos difíciles entre nosotros, tropiezos, cansancio y días en que nos costó encontrarnos. Y aun así no soltaste.</p>
+          <p>Estuviste ahí cuando la enfermedad de mi mamá me golpeó y me dejó sin piso. Fuiste un apoyo enorme en una situación donde nadie te exigía estar, y me sostuviste cuando yo ni sabía cómo respirar tranquilo. Gracias por quedarte incluso cuando las cosas entre nosotros no eran fáciles.</p>
+        </section>
+
+        <section class="pasaje pasaje-logros reveal" aria-labelledby="pasaje-orgullo">
+          <h3 id="pasaje-orgullo">Este año te vi lograr cosas enormes</h3>
+          <div class="logros">
+            <p>Me llena de orgullo haberte visto cerrar tu carrera y titularte de psicóloga. Vi de cerca la alegría, la frustración, el desgaste y las herramientas que te dieron para ayudar a varios pacientes.</p>
+            <p>Y me impresiona tu disciplina en el tatami: tu karate, que te llevó al cinturón negro, esa fuerza tranquila y ese carácter que no se quiebra fácil.</p>
+          </div>
+          <div class="pasaje-fotos">
+            <figure class="foto-impresa reveal-foto">
+              <button class="foto-btn" type="button" data-foto="xiomara-psicologa" aria-label="Ver foto: Xiomara en el escenario de la licenciatura de Psicología, con el diploma y flores">
+                <picture>
+                  <source srcset="assets/fotos/xiomara-psicologa.webp" type="image/webp">
+                  <img src="assets/fotos/xiomara-psicologa.jpg" width="787" height="1400" alt="Xiomara en el escenario de la licenciatura de Psicología, con el diploma y flores" loading="lazy">
+                </picture>
+              </button>
+              <figcaption>En la licenciatura de Psicología.</figcaption>
+            </figure>
+            <figure class="foto-impresa reveal-foto">
+              <button class="foto-btn" type="button" data-foto="xiomara-cinturon" aria-label="Ver foto: Xiomara sonriendo con el certificado del cinturón negro">
+                <picture>
+                  <source srcset="assets/fotos/xiomara-cinturon.webp" type="image/webp">
+                  <img src="assets/fotos/xiomara-cinturon.jpg" width="787" height="1400" alt="Xiomara sonriendo con el certificado del cinturón negro" loading="lazy">
+                </picture>
+              </button>
+              <figcaption>El día del cinturón negro.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="pasaje pasaje-cita reveal">
+          <blockquote>
+            <p>En medio de la rutina, de las preocupaciones de la casa, de las caídas y de todo lo que pesó este año, tú eres el lugar donde puedo estar tranquilo.</p>
+          </blockquote>
+        </section>
+      </article>
+
+      <section class="fotos" id="fotos" aria-labelledby="fotos-titulo">
+        <div class="fotos-head reveal">
+          <h2 id="fotos-titulo">Nuestras fotos</h2>
+          <p>Fotos de ustedes, de ella y del dojo. Toca una para verla grande.</p>
+        </div>
+        <p class="fotos-estado" id="fotos-estado" hidden></p>
+        <div class="fotos-muro">
+          <figure class="foto-impresa foto-a reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-calle" aria-label="Ver foto: Xiomara sonriendo, con chaqueta celeste, en la calle">
+              <picture>
+                <source srcset="assets/fotos/xiomara-calle.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-calle.jpg" width="1050" height="1400" alt="Xiomara sonriendo, con chaqueta celeste, en la calle" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>En la calle, con esa sonrisa.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-b reveal-foto">
+            <button class="foto-btn" type="button" data-foto="nosotros-casa" aria-label="Ver foto: Selfie de Osvaldo y Xiomara en casa">
+              <picture>
+                <source srcset="assets/fotos/nosotros-casa.webp" type="image/webp">
+                <img src="assets/fotos/nosotros-casa.jpg" width="1051" height="1400" alt="Selfie de Osvaldo y Xiomara en casa" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>En casa, sin apuro.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-c reveal-foto">
+            <button class="foto-btn" type="button" data-foto="nosotros-parque" aria-label="Ver foto: Selfie de Xiomara y Osvaldo al aire libre, bajo un árbol">
+              <picture>
+                <source srcset="assets/fotos/nosotros-parque.webp" type="image/webp">
+                <img src="assets/fotos/nosotros-parque.jpg" width="1051" height="1400" alt="Selfie de Xiomara y Osvaldo al aire libre, bajo un árbol" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Afuera, un día cualquiera.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-d reveal-foto">
+            <button class="foto-btn" type="button" data-foto="nosotros-lago" aria-label="Ver foto: Osvaldo y Xiomara abrazados frente al lago, al atardecer">
+              <picture>
+                <source srcset="assets/fotos/nosotros-lago.webp" type="image/webp">
+                <img src="assets/fotos/nosotros-lago.jpg" width="1800" height="1012" alt="Osvaldo y Xiomara abrazados frente al lago, al atardecer" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Frente al lago, al caer la tarde.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-e reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-atardecer" aria-label="Ver foto: Xiomara sonriendo en el malecón, con polera amarilla, al atardecer">
+              <picture>
+                <source srcset="assets/fotos/xiomara-atardecer.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-atardecer.jpg" width="787" height="1400" alt="Xiomara sonriendo en el malecón, con polera amarilla, al atardecer" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>En el malecón, al atardecer.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-f reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-dojo" aria-label="Ver foto: Xiomara sonriendo en el dojo, con cinturón café y polerón negro">
+              <picture>
+                <source srcset="assets/fotos/xiomara-dojo.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-dojo.jpg" width="787" height="1400" alt="Xiomara sonriendo en el dojo, con cinturón café y polerón negro" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Antes del examen, en el dojo.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-g reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-patada" aria-label="Ver foto: Xiomara en el examen de karate, con el uniforme blanco, lanzando una patada">
+              <picture>
+                <source srcset="assets/fotos/xiomara-patada.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-patada.jpg" width="846" height="1400" alt="Xiomara en el examen de karate, con el uniforme blanco, lanzando una patada" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>La patada del examen.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-h reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-cinturon" aria-label="Ver foto: Xiomara sonriendo con el certificado del cinturón negro">
+              <picture>
+                <source srcset="assets/fotos/xiomara-cinturon.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-cinturon.jpg" width="787" height="1400" alt="Xiomara sonriendo con el certificado del cinturón negro" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Con el certificado del cinturón negro.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-i reveal-foto">
+            <button class="foto-btn" type="button" data-foto="nosotros-noche" aria-label="Ver foto: Selfie de Osvaldo y Xiomara de noche, bajo un farol">
+              <picture>
+                <source srcset="assets/fotos/nosotros-noche.webp" type="image/webp">
+                <img src="assets/fotos/nosotros-noche.jpg" width="1050" height="1400" alt="Selfie de Osvaldo y Xiomara de noche, bajo un farol" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>De noche, los dos.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-j reveal-foto">
+            <button class="foto-btn" type="button" data-foto="nosotros-teatro" aria-label="Ver foto: Xiomara y Osvaldo frente al Teatro Municipal de Temuco">
+              <picture>
+                <source srcset="assets/fotos/nosotros-teatro.webp" type="image/webp">
+                <img src="assets/fotos/nosotros-teatro.jpg" width="1050" height="1400" alt="Xiomara y Osvaldo frente al Teatro Municipal de Temuco" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Frente al teatro.</figcaption>
+          </figure>
+          <figure class="foto-impresa foto-k reveal-foto">
+            <button class="foto-btn" type="button" data-foto="xiomara-retrato" aria-label="Ver foto: Retrato de Xiomara con suéter burdeo">
+              <picture>
+                <source srcset="assets/fotos/xiomara-retrato.webp" type="image/webp">
+                <img src="assets/fotos/xiomara-retrato.jpg" width="1050" height="1400" alt="Retrato de Xiomara con suéter burdeo" loading="lazy">
+              </picture>
+            </button>
+            <figcaption>Ella, así nomás.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="descarga" id="descarga" aria-labelledby="descarga-titulo">
+        <div class="descarga-hoja reveal">
+          <h2 id="descarga-titulo">La carta completa</h2>
+          <p>Aquí va el PDF, con todo lo que te escribí. Si al leerlo te da vergüenza, te ríes o se te aprieta un poco la garganta, quédate tranquila.</p>
+          <a class="btn btn-lacre" href="assets/carta/Carta_a_Xiomara.pdf" download="Carta_a_Xiomara.pdf">Guardar Carta_a_Xiomara.pdf</a>
+          <p class="firma">Con todo mi cariño,<br>Osvaldo</p>
+          <p class="posdata">P.D.: Cuando nos veamos, te debo la revancha en Street Fighter 6, una carrera en Mario Kart, un par de canciones de Just Dance y un abrazo largo de verdad.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>Feliz Navidad, Xiomi.</p>
+    </footer>
+
+    <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+      <div class="visor-barra">
+        <h2 id="visor-titulo">Foto</h2>
+        <button class="visor-cerrar" type="button" id="visor-cerrar">Cerrar foto</button>
+      </div>
+      <img id="visor-img" alt="" width="1400" height="1400">
+      <div class="visor-nav">
+        <button type="button" id="visor-prev">Foto anterior</button>
+        <button type="button" id="visor-next">Foto siguiente</button>
+      </div>
+    </dialog>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

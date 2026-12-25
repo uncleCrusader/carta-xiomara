@@ -1,0 +1,2 @@
+Guarda aquí la pista de fondo con el nombre fondo.mp3.
+El reproductor de la carta busca exactamente ese archivo.
